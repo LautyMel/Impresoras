@@ -371,7 +371,7 @@
         }
     },
     "2026-12": {
-        "ultima_actualizacion": "2026-12-01 12:37:53",
+        "ultima_actualizacion": "2026-12-01 12:48:16",
         "datos": {
             "Impresora 1": {
                 "ip": "10.25.5.19",
@@ -400,8 +400,8 @@
             },
             "Impresora 6": {
                 "ip": "10.25.5.24",
-                "Contador General": 1341,
-                "Porcentaje Tóner Negro": "42%",
+                "Contador General": 1343,
+                "Porcentaje Tóner Negro": "41%",
                 "Porcentaje Tóner Cian": "79%",
                 "Porcentaje Tóner Magenta": "82%",
                 "Porcentaje Tóner Amarillo": "75%"
