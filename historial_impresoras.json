@@ -371,7 +371,7 @@
         }
     },
     "2026-12": {
-        "ultima_actualizacion": "2026-12-09 09:44:09",
+        "ultima_actualizacion": "2026-12-09 09:54:57",
         "datos": {
             "Impresora 1": {
                 "ip": "10.25.5.19",
@@ -380,7 +380,7 @@
             },
             "Impresora 2": {
                 "ip": "10.25.5.20",
-                "Contador General": 16528,
+                "Contador General": 16531,
                 "Porcentaje Tóner Negro": "13%"
             },
             "Impresora 3": {
@@ -413,13 +413,13 @@
             },
             "Impresora 8": {
                 "ip": "10.209.87.29",
-                "Contador General": "ERROR",
-                "Porcentaje Tóner Negro": "ERROR"
+                "Contador General": 2800,
+                "Porcentaje Tóner Negro": "1%"
             },
             "Impresora 9": {
                 "ip": "10.209.87.142",
-                "Contador General": "ERROR",
-                "Porcentaje Tóner Negro": "ERROR"
+                "Contador General": 1890,
+                "Porcentaje Tóner Negro": "37%"
             }
         }
     }
