@@ -371,17 +371,17 @@
         }
     },
     "2026-12": {
-        "ultima_actualizacion": "2026-12-14 10:35:21",
+        "ultima_actualizacion": "2026-12-14 10:45:59",
         "datos": {
             "Impresora 1": {
                 "ip": "10.25.5.19",
-                "Contador General": 8578,
+                "Contador General": 8579,
                 "Porcentaje Tóner Negro": "81%"
             },
             "Impresora 2": {
                 "ip": "10.25.5.20",
-                "Contador General": 16929,
-                "Porcentaje Tóner Negro": "10%"
+                "Contador General": 16939,
+                "Porcentaje Tóner Negro": "9%"
             },
             "Impresora 3": {
                 "ip": "10.25.5.21",
@@ -390,7 +390,7 @@
             },
             "Impresora 4": {
                 "ip": "10.25.5.22",
-                "Contador General": 4821,
+                "Contador General": 4822,
                 "Porcentaje Tóner Negro": "88%"
             },
             "Impresora 5": {
@@ -400,21 +400,21 @@
             },
             "Impresora 6": {
                 "ip": "10.25.5.24",
-                "Contador General": 1421,
+                "Contador General": 1427,
                 "Porcentaje Tóner Negro": "40%",
-                "Porcentaje Tóner Cian": "77%",
-                "Porcentaje Tóner Magenta": "80%",
-                "Porcentaje Tóner Amarillo": "73%"
+                "Porcentaje Tóner Cian": "75%",
+                "Porcentaje Tóner Magenta": "78%",
+                "Porcentaje Tóner Amarillo": "69%"
             },
             "Impresora 7": {
                 "ip": "10.209.34.69",
-                "Contador General": "ERROR",
-                "Porcentaje Tóner Negro": "ERROR"
+                "Contador General": 3469,
+                "Porcentaje Tóner Negro": "1%"
             },
             "Impresora 8": {
                 "ip": "10.209.87.29",
-                "Contador General": "ERROR",
-                "Porcentaje Tóner Negro": "ERROR"
+                "Contador General": 2837,
+                "Porcentaje Tóner Negro": "1%"
             },
             "Impresora 9": {
                 "ip": "10.209.87.142",
