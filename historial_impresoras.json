@@ -371,11 +371,11 @@
         }
     },
     "2026-12": {
-        "ultima_actualizacion": "2026-12-18 14:40:32",
+        "ultima_actualizacion": "2026-12-18 14:50:51",
         "datos": {
             "Impresora 1": {
                 "ip": "10.25.5.19",
-                "Contador General": 8683,
+                "Contador General": 8707,
                 "Porcentaje Tóner Negro": "80%"
             },
             "Impresora 2": {
